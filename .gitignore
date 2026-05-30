@@ -102,3 +102,9 @@ ENV/
 .idea
 .pytest_cache/
 raw/blog_comments/
+
+# macOS
+.DS_Store
+
+# EDA 中間ファイル（再生成可能）
+figures/_*.csv
